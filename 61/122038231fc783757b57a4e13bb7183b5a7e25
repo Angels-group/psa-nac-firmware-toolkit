@@ -1,0 +1,18 @@
+.gitignore
+  h_4e27b069819779 1-12
+README.md
+  h_4e27b069819779 1-159
+psa_firmware_toolkit.py
+  h_4e27b069819779 1-901
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.18",
+  "base_commit_sha": "61122038231fc783757b57a4e13bb7183b5a7e25",
+  "prompts": {},
+  "humans": {
+    "h_4e27b069819779": {
+      "author": "dzianis.voranau <dzianis.voranau@users.noreply.github.com>"
+    }
+  }
+}
