@@ -10,3 +10,7 @@ firmware_map.html
 
 .DS_Store
 __pycache__/
+
+# Local-only notes for an AI agent / future session: machine paths, account names,
+# operational instructions. Never meant for the public repo.
+AI_CONTEXT.local.md
