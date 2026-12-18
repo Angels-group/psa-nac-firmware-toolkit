@@ -1,0 +1,12 @@
+# Firmware archive, decryption key and generated output — never commit these.
+# The archive and key are vendor-distributed and license-restricted; the
+# unpacked/extracted trees and the HTML report are multi-GB generated output
+# that anyone can reproduce locally with the toolkit script.
+PSA_ovip-int-firmware*.tar
+*.key
+unpacked/
+unpacked_extracted/
+firmware_map.html
+
+.DS_Store
+__pycache__/
