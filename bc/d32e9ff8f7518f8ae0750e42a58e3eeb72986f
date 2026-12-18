@@ -1,0 +1,14 @@
+.gitignore
+  h_4e27b069819779 13-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.18",
+  "base_commit_sha": "bcd32e9ff8f7518f8ae0750e42a58e3eeb72986f",
+  "prompts": {},
+  "humans": {
+    "h_4e27b069819779": {
+      "author": "dzianis.voranau <dzianis.voranau@users.noreply.github.com>"
+    }
+  }
+}
