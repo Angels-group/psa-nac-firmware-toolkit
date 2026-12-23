@@ -51,20 +51,20 @@ single self-contained HTML report:
 1. **Domains overview** — one row per domain, with file count, total size and a
    proportion bar. Clicking a row filters the tree below to that domain.
 
-   ![Domains overview](screens/Domains.png)
+   ![Domains overview](screens/domains-overview.png)
 
 2. **SWL modules** — the top-level, independently signed update packages (the numeric IDs
    you see in the SWL tree, e.g. `1010103` = main rootfs, `1010401` = DAB tuner firmware,
    `1010640` = GPS firmware), with a plain-language description of what each one is and the
    files it carries.
 
-   ![SWL modules](screens/SWL.png)
+   ![SWL modules](screens/swl-modules.png)
 
 3. **File tree** — the full extracted tree, color-coded and tagged by domain, with a
    free-text filter box that searches the whole tree and auto-expands matching branches
    (the screenshot below is filtered to `carplay`).
 
-   ![File tree, filtered to "carplay"](screens/File_tree.png)
+   ![File tree, filtered to "carplay"](screens/file-tree-carplay.png)
 
 ## Requirements
 
